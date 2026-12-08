@@ -21,7 +21,7 @@ BANNER_PATH = os.path.join(ASSETS_DIR, "control_banner.png.jpeg")
 PROFILE_BOX_PATH = os.path.join(ASSETS_DIR, "profile_box.png.jpeg")
 GUIDE_PANEL_PATH = os.path.join(ASSETS_DIR, "guide_panel.png.jpeg")
 
-CREATE_ROOM_CHANNEL_ID = 0
+CREATE_ROOM_CHANNEL_ID = 1579720308846231582
 CREATE_ROOM_NAMES = {"create room", "join to create", "كريت روم", "انشاء روم"}
 
 # guild_id -> log_channel_id (يتم ضبطه بأمر -كنترول)
